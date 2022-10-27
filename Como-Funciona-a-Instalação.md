@@ -1,0 +1,4 @@
+A instalação é bem simples e rápida, o cliente solicita ou cria o acesso, somente leitura, ao banco de dados do sistema, para todos os usuários que devem acessar a planilha, garantindo segurança às informações.
+Enviaremos a planilha em branco, e através de acesso remoto configuramos a conexão ao banco de dados, já efetuando os testes de acesso junto ao cliente.
+Após a configuração, o cliente deverá replicar a planilha configurada, nas máquinas onde os usuários trabalham.
+Pronto, agora é só usar a imaginação, construir suas visões, analises, indicadores, gráficos e ser o dono de suas histórias !
